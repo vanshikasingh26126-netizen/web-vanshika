@@ -1,3 +1,1 @@
-**Name:** BHANSHIKA Singh
-
-**University:** IIT Chomu
+**Name:** Vanshika Singh
